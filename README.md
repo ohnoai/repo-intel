@@ -14,7 +14,7 @@ conversation without pasting the repo in by hand.
 **Extracted from SliceBoard on 2026-08-06.** This tool was built and originally lived inside
 `ohnoai/sliceboard`, tied to one project's repository. It's general-purpose - `--root` drives all
 file and configuration resolution, and the planning collector degrades cleanly to generic defaults
-against any repository - so it now has its own home. Point `--root` at any repository instead of
+against any repository - so it now has [its own home](https://github.com/oddestly/repo-intel). Point `--root` at any repository instead of
 copying the tool into each one. See
 [`docs/decisions/2026-08-06-repository-intelligence-exporter-extraction.md`](docs/decisions/2026-08-06-repository-intelligence-exporter-extraction.md)
 for the extraction record and [`docs/README.md`](docs/README.md) for the full history and design
